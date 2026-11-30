@@ -24,19 +24,15 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Reconstruct website
+      - name: Verify website
         run: |
-          cat doodle-site.part01 doodle-site.part02 doodle-site.part03 > /tmp/doodle-site.zip
-          unzip -tq /tmp/doodle-site.zip
-          mkdir -p _site
-          unzip -q /tmp/doodle-site.zip -d _site
-          touch _site/.nojekyll
-          test -f _site/index.html
+          test -f site/index.html
+          touch site/.nojekyll
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
-          path: _site
+          path: site
 
   deploy:
     needs: build

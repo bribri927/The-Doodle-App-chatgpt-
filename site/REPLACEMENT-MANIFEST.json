@@ -1,0 +1,26 @@
+[
+  {
+    "id": "v2-m400-352",
+    "title": "100 Days of School: 100 Stars",
+    "status": "new-vector-replacement",
+    "source": "vector-originals/v2-m400-352.svg",
+    "sourceSha256": "0052d97346b8fefb034ba2879581abe6b75214d825d53cb76eb153fb70e51440",
+    "artworkSha256": "9ea3af6b721c0d9b11ca9c619694ba7a519fd17caaa0f6805d1b6a01b4907357"
+  },
+  {
+    "id": "v2-m400-353",
+    "title": "You Belong Botanical Lettering",
+    "status": "new-vector-replacement",
+    "source": "vector-originals/v2-m400-353.svg",
+    "sourceSha256": "3f129af0c56ceece520440a3566a652ac05ad8059d8ffc5f3057191e0567153c",
+    "artworkSha256": "0d42152752f6633e2f954d5eff508dceb7ccf518bfa70d242374dc4deea37b7d"
+  },
+  {
+    "id": "v2-m400-354",
+    "title": "Thank You Flower Bouquet: Ceramic Vase",
+    "status": "new-vector-replacement",
+    "source": "vector-originals/v2-m400-354.svg",
+    "sourceSha256": "f1cf3e4f22f11ad0bc1accd78dad8e307ee606c35971d0aefab46fc5550b7ab9",
+    "artworkSha256": "4818fc789cafe5d19aeaf47750c43edad0cc8697842352f3edb5a807bef5fffb"
+  }
+]

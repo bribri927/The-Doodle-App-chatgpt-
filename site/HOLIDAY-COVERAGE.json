@@ -1,0 +1,335 @@
+{
+  "targetPerTheme": 10,
+  "uniqueLibraryPages": 400,
+  "themes": [
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Halloween",
+      "previous": 2,
+      "current": 6,
+      "remaining": 4
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Thanksgiving",
+      "previous": 2,
+      "current": 8,
+      "remaining": 2
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Friendsgiving",
+      "previous": 2,
+      "current": 2,
+      "remaining": 8
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Winter Holidays",
+      "previous": 17,
+      "current": 30,
+      "remaining": 0
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Christmas",
+      "previous": 5,
+      "current": 10,
+      "remaining": 0
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Hanukkah",
+      "previous": 2,
+      "current": 7,
+      "remaining": 3
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Kwanzaa",
+      "previous": 2,
+      "current": 5,
+      "remaining": 5
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Winter Train Adventures",
+      "previous": 2,
+      "current": 2,
+      "remaining": 8
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Kindness Countdown",
+      "previous": 2,
+      "current": 12,
+      "remaining": 0
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Valentine’s Day",
+      "previous": 3,
+      "current": 6,
+      "remaining": 4
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Friendship",
+      "previous": 4,
+      "current": 9,
+      "remaining": 1
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "St. Patrick’s Day",
+      "previous": 2,
+      "current": 5,
+      "remaining": 5
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Spring",
+      "previous": 10,
+      "current": 15,
+      "remaining": 0
+    },
+    {
+      "group": "Major & Traditional Holidays",
+      "theme": "Easter",
+      "previous": 2,
+      "current": 5,
+      "remaining": 5
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Hispanic Heritage Month",
+      "previous": 0,
+      "current": 2,
+      "remaining": 8
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Native American Heritage Month",
+      "previous": 0,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Constitution Day",
+      "previous": 0,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Veterans Day",
+      "previous": 0,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Martin Luther King Jr. Day",
+      "previous": 0,
+      "current": 2,
+      "remaining": 8
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Lunar New Year",
+      "previous": 2,
+      "current": 5,
+      "remaining": 5
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Black History Month",
+      "previous": 0,
+      "current": 2,
+      "remaining": 8
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Women’s History Month",
+      "previous": 0,
+      "current": 3,
+      "remaining": 7
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Presidents’ Day",
+      "previous": 0,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Earth Day",
+      "previous": 10,
+      "current": 10,
+      "remaining": 0
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Cinco de Mayo",
+      "previous": 0,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "AAPI Heritage Month",
+      "previous": 0,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Memorial Day",
+      "previous": 0,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "Cultural, Civic & Historical Observances",
+      "theme": "Juneteenth",
+      "previous": 0,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "School & Fun Theme Days",
+      "theme": "100th Day of School",
+      "previous": 1,
+      "current": 2,
+      "remaining": 8
+    },
+    {
+      "group": "School & Fun Theme Days",
+      "theme": "Read Across America",
+      "previous": 9,
+      "current": 11,
+      "remaining": 0
+    },
+    {
+      "group": "School & Fun Theme Days",
+      "theme": "World Read Aloud Day",
+      "previous": 10,
+      "current": 13,
+      "remaining": 0
+    },
+    {
+      "group": "School & Fun Theme Days",
+      "theme": "Pi Day",
+      "previous": 2,
+      "current": 2,
+      "remaining": 8
+    },
+    {
+      "group": "School & Fun Theme Days",
+      "theme": "Teacher & Staff Appreciation",
+      "previous": 4,
+      "current": 6,
+      "remaining": 4
+    },
+    {
+      "group": "School & Fun Theme Days",
+      "theme": "Pajama Day",
+      "previous": 1,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "School & Fun Theme Days",
+      "theme": "Movie Day",
+      "previous": 1,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "School & Fun Theme Days",
+      "theme": "End of School Year",
+      "previous": 3,
+      "current": 5,
+      "remaining": 5
+    },
+    {
+      "group": "School & Fun Theme Days",
+      "theme": "Beach & Picnic Day",
+      "previous": 4,
+      "current": 4,
+      "remaining": 6
+    },
+    {
+      "group": "Other Holidays & Seasons",
+      "theme": "New Year’s Day",
+      "previous": 2,
+      "current": 3,
+      "remaining": 7
+    },
+    {
+      "group": "Other Holidays & Seasons",
+      "theme": "Día de los Muertos",
+      "previous": 1,
+      "current": 3,
+      "remaining": 7
+    },
+    {
+      "group": "Other Holidays & Seasons",
+      "theme": "Diwali",
+      "previous": 1,
+      "current": 3,
+      "remaining": 7
+    },
+    {
+      "group": "Other Holidays & Seasons",
+      "theme": "Mother’s Day",
+      "previous": 1,
+      "current": 2,
+      "remaining": 8
+    },
+    {
+      "group": "Other Holidays & Seasons",
+      "theme": "Father’s Day",
+      "previous": 0,
+      "current": 2,
+      "remaining": 8
+    },
+    {
+      "group": "Other Holidays & Seasons",
+      "theme": "Independence Day",
+      "previous": 1,
+      "current": 1,
+      "remaining": 9
+    },
+    {
+      "group": "Other Holidays & Seasons",
+      "theme": "Back to School",
+      "previous": 4,
+      "current": 4,
+      "remaining": 6
+    },
+    {
+      "group": "Other Holidays & Seasons",
+      "theme": "Summer",
+      "previous": 4,
+      "current": 4,
+      "remaining": 6
+    },
+    {
+      "group": "Other Holidays & Seasons",
+      "theme": "Autumn",
+      "previous": 4,
+      "current": 11,
+      "remaining": 0
+    },
+    {
+      "group": "Other Holidays & Seasons",
+      "theme": "Winter",
+      "previous": 18,
+      "current": 19,
+      "remaining": 0
+    }
+  ]
+}
